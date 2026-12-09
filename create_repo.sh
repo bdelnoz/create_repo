@@ -309,13 +309,15 @@ ensure_gitignore() {
         "infos/"
         "result/"
         "results/"
-        "backup/"
         "*.log"
         "*.zip"
         "*.tar.gz"
         "*.rar"
         "certs/"
         "secrets/"
+        ".secrets"
+        ".old/"
+        ".zip/"
     )
 
     if [ ! -f "$gitignore_path" ]; then
